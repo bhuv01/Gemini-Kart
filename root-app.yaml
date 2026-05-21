@@ -9,7 +9,7 @@ spec:
   project: default
   source:
     repoURL: 'https://github.com/bhuv01/gemini-kart.git' 
-    targetRevision: HEAD
+    targetRevision: main
     path: argocd-apps
   destination:
     server: 'https://kubernetes.default.svc'
